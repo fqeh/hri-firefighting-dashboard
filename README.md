@@ -235,6 +235,10 @@ Check `--help` for configurable policies, seeds, observation radius, trust and t
 - [HRI reasoning](ros2_ws/src/hri_reasoning/README.md): hypotheses, warning costs, messages and baselines.
 - [Dashboard](dashboard/README.md): telemetry API and local development.
 - [Demo dashboard guide](docs/DEMO_DASHBOARD.md): single-screen layout, 3D layers, escalation, remote sharing.
+- [Demo video](docs/DEMO_VIDEO.md): one forest run in which the lookout stays silent about a log the crew has seen and warns about a fire it has not.
+- [Result figures](docs/figures/): slide figures drawn by `evaluation/result_figures.py`.
+- [Method comparison](docs/METHOD_COMPARISON.md): decision and inference methods scored offline, proposal contributions, known issues.
+- [Dataset pilot](docs/DATASET_PILOT.md): value iteration and Q-learning on OpenStreetMap trails and assembly points.
 - [Dependencies](docs/DEPENDENCIES.md): platform compatibility, sources and licenses.
 - [Research report](docs/RESEARCH_REPORT.md): hypotheses, interpretation and limitations.
 - [Measured outcomes](results/report/RESULTS.md): actual baseline results, including the null B4 benefit in this matrix.

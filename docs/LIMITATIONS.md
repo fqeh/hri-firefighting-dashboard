@@ -2,9 +2,15 @@
 
 ## Presentation demo build
 
+- **Evidence gate.** On the four-route map, the step Start → Fork counts as an informative crew action through a negligible likelihood difference, so in case F B4 warns at 9.0 s on the prior (P = 0.69) instead of after the choice at Fork (11.5 s, 0.83). [Details](METHOD_COMPARISON.md#known-issue-the-evidence-gate).
+- **Declared route.** `/hri/human_intent` carries the crew's planned path, computed from its private knowledge. In case E that path, not the inference, explains B4's silence. [Details](METHOD_COMPARISON.md#known-issue-the-declared-route).
+- **Trust.** Trust exists only inside the simulated crew. It is not in the warning MDP state, so no policy here trades a warning now against compliance later. [Details](METHOD_COMPARISON.md#proposal-contributions).
+- **Dataset pilot.** The [route pilot](DATASET_PILOT.md) uses real maps, assembly points and fire perimeters, but assumed plumes, blocking probabilities and costs. It tests route choice, not belief-aware warnings.
 - **Rendering.** The web 3D view renders Gazebo's SDF geometry and live telemetry. It is a visualization, not a second simulator. Hazards appear only once observed. Agent poses are interpolated between telemetry updates.
 - **Smoke.** Occlusion is a radius test around observed clouds, not ray-traced visibility. Smoke does not reduce the crew's own sight.
-- **Fire with smoke.** `hazard_fire_smoke` is a static blocking incident; it does not spread. Fire-model fronts still use the original passable-with-exposure semantics.
+- **Fire with smoke.** `hazard_fire_smoke` is a static blocking incident; it does not spread. No scenario fills the air with smoke, so neither the crew's nor the UAV's sight degrades with it.
+- **Fire effects on robots.** Fire has no heat, damage or wind effect on the UAV or the ground robot. The UAV follows scripted poses over the fire; the ground robot only avoids fire that is on its map.
+- **Human participants.** None. Crews and operators are simulated with an assumed choice model, and the costs are set by hand. Fire-model fronts still use the original passable-with-exposure semantics.
 - **Escalation.** Send operator only records the dispatch: no rescue team, extraction or crew response is simulated. Escalation uses the planner's observed edge states, so a blockage nobody has seen cannot trigger it.
 - **Comparability.** The new map (four routes), UAV-only observation, UAV start and visit behaviour, and the forest's 8× hazardous-trail cost change the forest scenarios. Earlier measured results were produced before these changes and were not re-run.
 - **Sharing.** The Cloudflare quick tunnel used by `scripts/run_public.sh` has no authentication and no uptime guarantee, and it does not carry server-sent events (the UI polls instead).

@@ -4,10 +4,10 @@
 
 1. **Introduce the actors.** Use the figures in the presentation: lookout (UAV or robot), human (crew or operator), hazards, goal.
 2. **Crew unaware.** Scenario → **Crew unaware** → **Load scenario & policy** → wait for the load → Layers: hide **Trees** → **▶ Resume**.
-   - About 5 s: the crew walks from Start towards Fork, skipping the north route (Trail D). The ToM counts it as evidence that they think A or B is open.
-   - About 9 s: the tree falls on Trail A (t = 8 s), the UAV sees it (*Observe* turns red), and B4 warns at once (P ≈ 69 % above the bar). Pause here to explain the floating belief map (W2: ToM + HMM) and *Should the lookout speak?* (W3).
+   - About 5 s: the crew walks from Start towards Fork, skipping the north route (Trail D). This step says almost nothing about what they believe.
+   - About 9 s: the tree falls on Trail A (t = 8 s), the UAV sees it (*Observe* turns red), and B4 warns at once (P ≈ 69 %, above the bar). Pause here to explain the floating belief map (W2: ToM + HMM) and *Should the lookout speak?* (W3). **Do not say that the first step revealed the crew's belief:** 69 % is the prior, and the warning follows from it ([known issue](METHOD_COMPARISON.md#known-issue-the-evidence-gate)). What the inference adds is the rise to 83 % once a crew turns onto Trail A.
    - About 13 s: the crew turns to Trail B and the belief map turns Trail A red (`=`). **Acknowledge** the warning.
-3. **Crew knows.** Same steps with **Crew knows**: no warning. In *Same moment, four policies*, B3 would warn but B4 stays silent: the false alarm that erodes trust (W1·D2).
+3. **Crew knows.** Same steps with **Crew knows**: no warning. In *Same moment, four policies*, B3 would warn but B4 stays silent: the false alarm that erodes trust (W1·D2). If asked why, the crew's declared route already avoids Trail A ([known issue](METHOD_COMPARISON.md#known-issue-the-declared-route)).
 4. **Escalation (optional).** In F, inject the tree on Trail B and fire + smoke on Trails C and D. When the fourth route closes, **No escape route · Send operator** appears. Press **Send operator**.
 5. **Oil facility.** Case *unaware*, B4. In Robot, set East assembly point via Corridor b → Request → Approve. About 8 s: debris, then a warning to the operator → Acknowledge → approve the new revision. *no_safe* shows the robot refusing to move when no safe route exists.
 

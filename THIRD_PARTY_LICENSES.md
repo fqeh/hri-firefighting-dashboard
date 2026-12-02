@@ -15,6 +15,13 @@ Original project code and generated SDF/terrain assets are distributed under Apa
 | TypeScript | Type checking and compilation | Apache-2.0; [TypeScript](https://github.com/microsoft/TypeScript) |
 | Vite / Vitest | Frontend build and tests | MIT; pinned versions in `dashboard/package-lock.json` |
 
+Data downloaded by `evaluation/dataset_pilot/` (not redistributed in this repository):
+
+| Data | Use | Licence |
+| --- | --- | --- |
+| OpenStreetMap extracts | Trails, roads and assembly points of the dataset pilot | © OpenStreetMap contributors, [ODbL 1.0](https://www.openstreetmap.org/copyright) |
+| NIFC InterAgency fire perimeter history | Forest hazard areas of the dataset pilot | Public ArcGIS service; licence terms not checked, so check them before redistributing perimeters |
+
 The exact ROS apt packages and runtime sources for the verified image are recorded in the result runtime manifests. The bridge overlay is pinned and hash-checked by the build scripts. Generated terrain assets are original; the dependency review found no fetched third-party mesh models. For deployment or redistribution, retain notices from installed ROS and npm packages and review the specific package license files; this table is a project-level summary, not legal advice.
 
 See [DEPENDENCIES.md](docs/DEPENDENCIES.md) for version compatibility, provenance and mirror details.

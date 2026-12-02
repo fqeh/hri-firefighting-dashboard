@@ -123,6 +123,17 @@ perception policy. The live B4 controller uses the initial cost-sensitive policy
 python3 evaluation/policy_comparison.py --seed 42 --output results/policy_model.json
 ```
 
+## Offline analyses (no simulator)
+
+| Folder | Question | Documentation |
+| --- | --- | --- |
+| `method_comparison/` | Which decision and inference method is better, and which meets the proposal's contributions? | [METHOD_COMPARISON.md](../docs/METHOD_COMPARISON.md) |
+| `dataset_pilot/` | Do value iteration and Q-learning choose a better trail or assembly point on real maps? | [DATASET_PILOT.md](../docs/DATASET_PILOT.md) |
+
+`result_figures.py` draws the slide figures in `docs/figures/` from these outputs and from the Phase 4 and 5 matched comparisons.
+
+Neither is a Gazebo result. Outputs go to the git-ignored `results/method_comparison/` and `results/dataset_pilot/`.
+
 ## Metric definitions
 
 Only complete integrated trials are included in group summaries. Groups isolate
